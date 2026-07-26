@@ -2,86 +2,74 @@
 // Replace every TODO with public information you have reviewed before publishing.
 
 export const profile = {
-  name: 'Hardy',
-  initials: 'YN',
-  title: 'TODO: Your Professional Headline',
+  name: 'Haotian Jia',
+  initials: 'JT',
+  title: 'Economics & Finance & Computer Science',
   eyebrow: 'Portfolio · 2026',
   summary:
-    'TODO: Write two or three sentences about what you study or do, the problems you enjoy solving, and the kind of opportunity you are looking for.',
-  location: 'TODO: City, Country (optional)',
-  availability: 'TODO: Add your current availability (optional)',
-  email: 'public-email@example.com',
+    'A student want to find portfolio that can beat the market.',
+  location: 'Champaign, Illinois',
+  availability: 'Looking for intern',
+  email: 'ardorttttt@gmail.com',
   resumeUrl: '',
 }
 
 export const about = {
-  heading: 'A thoughtful builder with a bias for clarity.',
+  heading: 'A curious soul with open mind yet a little lazy',
   paragraphs: [
-    'TODO: Introduce your background and the path that led you to your current interests.',
-    'TODO: Describe how you work, what you care about, or what you are learning next.',
+    'Walking, thinking, wondering brought me here',
+    'Now want to build porfolio, understanding and using AI',
   ],
   principles: [
-    'TODO: Add a principle that guides your work',
-    'TODO: Add a strength you can support with evidence',
-    'TODO: Add an area you are actively learning',
+    'Why do this',
+    'How to do well',
+    'Did I grow',
   ],
 }
 
 export const education = [
   {
-    school: 'TODO: University or school name',
-    degree: 'TODO: Degree and field of study',
-    period: 'TODO: Start year — End year',
-    details: 'TODO: Add relevant coursework, activities, or omit this sentence.',
+    school: 'University of Illinois',
+    degree: 'Economics',
+    period: '2025-2028(expected)',
+    details: 'STAT400, CS128'
+  },
+  {
+    school: 'Shenzhen University',
+    degree: 'Finance',
+    period: '2023-2025',
+    details: 'CFA level 1'
   },
 ]
 
 export const skillGroups = [
   {
     title: 'Languages',
-    items: ['TODO: Language 1', 'TODO: Language 2', 'TODO: Language 3'],
+    items: ['Mandarin(native)', 'English(IELTS 7.5)', 'Japanese(learning)'],
   },
   {
     title: 'Tools & platforms',
-    items: ['TODO: Tool 1', 'TODO: Tool 2', 'TODO: Tool 3'],
+    items: ['AI Agent'],
   },
   {
     title: 'Working knowledge',
-    items: ['TODO: Topic 1', 'TODO: Topic 2', 'TODO: Topic 3'],
+    items: ['Stock trading', 'Limit-up research'],
   },
 ]
 
 export const projects = [
   {
     number: '01',
-    title: 'TODO: Project name',
+    title: 'Personal website',
     description:
-      'TODO: Explain the problem, what you built, and what you personally contributed. Add a measurable result only when you can verify it.',
-    technologies: ['TODO: Technology', 'TODO: Technology'],
-    link: '',
-    linkLabel: 'View project',
-  },
-  {
-    number: '02',
-    title: 'TODO: Project name',
-    description:
-      'TODO: Explain the project in plain language and highlight one interesting technical or product decision.',
-    technologies: ['TODO: Technology', 'TODO: Technology'],
-    link: '',
-    linkLabel: 'View project',
-  },
-  {
-    number: '03',
-    title: 'TODO: Project name',
-    description:
-      'TODO: Add another project, research experience, or case study that represents the work you want to do next.',
-    technologies: ['TODO: Technology', 'TODO: Technology'],
+      'A starting point for me in AI agent based developing. Used Codex with GPT 5.6, built a personal website to show the past experience, learned the function of node.js and git',
+    technologies: ['Agent basics', 'node.js'],
     link: '',
     linkLabel: 'View project',
   },
 ]
 
 export const socialLinks = [
-  { label: 'GitHub', url: '' },
-  { label: 'LinkedIn', url: '' },
+  { label: 'GitHub', url: 'https://github.com/ardorttttt' },
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/haotian-jia-57a658382' },
 ]
